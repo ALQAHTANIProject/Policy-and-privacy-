@@ -1,0 +1,392 @@
+/* ===== متغيرات الألوان والأنماط (رسمي) ===== */
+:root {
+    --primary-color: #0056b3; /* أزرق داكن رسمي */
+    --dark-color: #212529; /* أسود رسمي */
+    --light-color: #f8f9fa; /* خلفية فاتحة */
+    --text-color: #333;
+    --border-color: #dee2e6; /* حدود رمادية فاتحة */
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    --transition: all 0.2s ease-in-out;
+}
+
+/* ===== إعادة تعيين عام ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.8;
+    color: var(--text-color);
+    background-color: var(--light-color);
+    direction: rtl;
+}
+
+/* ===== الحاوية الرئيسية ===== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow);
+}
+
+/* ===== الشريط العلوي (Header) ===== */
+.header {
+    background: var(--dark-color); /* لون موحد أكثر رسمية */
+    color: white;
+    padding: 30px 20px;
+    box-shadow: var(--shadow);
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: white;
+    padding: 5px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    object-fit: cover;
+}
+
+.header-text h1 {
+    font-size: 2em;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.subtitle {
+    font-size: 1em;
+    opacity: 0.9;
+    font-weight: 300;
+}
+
+/* ===== المحتوى الرئيسي ===== */
+.main-content {
+    flex: 1;
+    padding: 40px 20px;
+}
+
+.content-wrapper {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ===== الشريط الجانبي (Sidebar) ===== */
+.sidebar {
+    position: sticky;
+    top: 20px;
+    height: fit-content;
+}
+
+.sidebar-logo {
+    background: var(--light-color); /* خلفية فاتحة أكثر رسمية */
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid var(--border-color);
+    margin-bottom: 20px;
+}
+
+.sidebar-image {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    border-radius: 5px;
+}
+
+.sidebar-info {
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.sidebar-info h3 {
+    color: var(--dark-color);
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px;
+}
+
+.sidebar-info ul {
+    list-style: none;
+}
+
+.sidebar-info li {
+    padding: 8px 0;
+    font-size: 0.9em;
+    transition: var(--transition);
+}
+
+.sidebar-info li:hover {
+    color: var(--primary-color);
+    padding-right: 5px;
+}
+
+/* ===== محتوى السياسة ===== */
+.policy-content {
+    background: white;
+}
+
+.policy-section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.policy-section:last-child {
+    border-bottom: none;
+}
+
+.policy-section h2 {
+    font-size: 1.8em;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.policy-section h3 {
+    font-size: 1.2em;
+    color: var(--dark-color);
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.intro-text {
+    font-size: 1em;
+    line-height: 1.7;
+    color: #555;
+    background: var(--light-color);
+    padding: 15px;
+    border-right: 3px solid var(--primary-color);
+    border-radius: 4px;
+    margin: 15px 0;
+}
+
+/* ===== قائمة البيانات ===== */
+.data-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.data-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px;
+    background: var(--light-color);
+    border-radius: 4px;
+    border-right: 3px solid var(--primary-color);
+    transition: var(--transition);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.data-item:hover {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.data-icon {
+    font-size: 1.2em;
+    flex-shrink: 0;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.data-info strong {
+    display: block;
+    color: var(--dark-color);
+    margin-bottom: 3px;
+    font-size: 1em;
+}
+
+.data-info p {
+    color: #666;
+    font-size: 0.9em;
+}
+
+/* ===== قائمة الاستخدام ===== */
+.usage-list {
+    list-style: none;
+    margin: 15px 0;
+}
+
+.usage-list li {
+    padding: 8px 0;
+    padding-right: 15px;
+    border-bottom: 1px dashed var(--border-color);
+    position: relative;
+}
+
+.usage-list li:before {
+    content: '•'; /* نقطة رسمية */
+    position: absolute;
+    right: 0;
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.usage-list li:last-child {
+    border-bottom: none;
+}
+
+/* ===== صناديق مميزة ===== */
+.highlight-box {
+    background: var(--light-color);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.highlight-box p {
+    margin: 8px 0;
+    line-height: 1.7;
+}
+
+.highlight-box strong {
+    color: var(--dark-color);
+}
+
+/* ===== صندوق الحقوق ===== */
+.rights-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.right-item {
+    background: var(--light-color);
+    padding: 15px;
+    border-radius: 4px;
+    border-right: 3px solid var(--primary-color);
+    transition: var(--transition);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.right-item:hover {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.right-item h4 {
+    color: var(--primary-color);
+    margin-bottom: 5px;
+    font-size: 1em;
+}
+
+.right-item p {
+    color: #666;
+    font-size: 0.9em;
+}
+
+.contact-text {
+    margin-top: 15px;
+    padding: 10px;
+    background: var(--light-color);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    color: #555;
+    text-align: center;
+}
+
+/* ===== صندوق الموافقة ===== */
+.consent-box {
+    background: var(--primary-color);
+    color: white;
+    padding: 20px;
+    border-radius: 4px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.consent-box p {
+    font-size: 1em;
+    line-height: 1.6;
+}
+
+/* ===== تذييل السياسة ===== */
+.policy-footer {
+    background: var(--light-color);
+    padding: 15px;
+    border-top: 1px solid var(--border-color);
+    border-radius: 4px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.policy-footer p {
+    margin: 5px 0;
+    color: #666;
+    font-size: 0.9em;
+}
+
+/* ===== التذييل السفلي ===== */
+.page-footer {
+    background: var(--dark-color);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+    border-top: 3px solid var(--primary-color);
+}
+
+.page-footer p {
+    margin: 5px 0;
+    font-size: 0.85em;
+}
+
+.page-footer a {
+    color: var(--light-color);
+    text-decoration: underline;
+    transition: var(--transition);
+}
+
+.page-footer a:hover {
+    color: var(--primary-color);
+}
+
+/* ===== الاستجابة للشاشات الصغيرة ===== */
+@media (max-width: 768px) {
+    .content-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        position: static;
+    }
+
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .rights-box {
+        grid-template-columns: 1fr;
+    }
+}
+
